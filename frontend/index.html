@@ -3,8 +3,82 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LangChain Vector RAG Hub — Qdrant & Supabase Cloud</title>
-  <meta name="description" content="LangChain Vector RAG system powered by Qdrant Cloud, Supabase, Hybrid Search (Dense + BM25), Query Expansion, FlashRank Reranking, and Tool Calling." />
+  <title>Graph RAG Explorer | Ask Questions on a Knowledge Graph</title>
+  <meta name="description" content="Turn documents into a Neo4j knowledge graph and ask questions with multi-hop graph search, global search or hybrid vector search. A Graph RAG app in Python." />
+  <meta name="author" content="Massna Ijaz" />
+  <link rel="canonical" href="https://graph-rag-explorer.vercel.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Graph RAG Explorer" />
+  <meta property="og:title" content="Graph RAG Explorer | Ask Questions on a Knowledge Graph" />
+  <meta property="og:description" content="Turn documents into a Neo4j knowledge graph and ask questions with multi-hop graph search, global search or hybrid vector search. A Graph RAG app in Python." />
+  <meta property="og:url" content="https://graph-rag-explorer.vercel.app/" />
+  <meta property="og:image" content="https://graph-rag-explorer.vercel.app/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Knowledge graph from a text about space: NASA, Mars, Earth and the Perseverance rover, joined by relations such as orbits, explores and landed_on" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://graph-rag-explorer.vercel.app/#app",
+        "name": "Graph RAG Explorer",
+        "url": "https://graph-rag-explorer.vercel.app/",
+        "description": "Turn documents into a Neo4j knowledge graph and ask questions with multi-hop graph search, global search or hybrid vector search. A Graph RAG app in Python.",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "author": {
+          "@id": "https://massna-ijaz-portfolio.vercel.app/#massna-ijaz"
+        },
+        "image": "https://graph-rag-explorer.vercel.app/og.png",
+        "featureList": [
+          "Knowledge graph extraction from PDF, DOCX and TXT files",
+          "Multi-hop graph search in Neo4j",
+          "Global search over Louvain communities",
+          "Hybrid vector search with BM25 and reranking",
+          "Interactive graph view"
+        ]
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://graph-rag-explorer.vercel.app/#code",
+        "name": "Graph RAG Explorer source code",
+        "codeRepository": "https://github.com/massna-ijaz/graph-rag-explorer",
+        "programmingLanguage": [
+          "Python",
+          "JavaScript"
+        ],
+        "author": {
+          "@id": "https://massna-ijaz-portfolio.vercel.app/#massna-ijaz"
+        },
+        "targetProduct": {
+          "@id": "https://graph-rag-explorer.vercel.app/#app"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://massna-ijaz-portfolio.vercel.app/#massna-ijaz",
+        "name": "Massna Ijaz",
+        "url": "https://massna-ijaz-portfolio.vercel.app/",
+        "jobTitle": "Machine Learning Engineer and Computer Vision Researcher",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Gujrat"
+        },
+        "sameAs": [
+          "https://github.com/massna-ijaz",
+          "https://www.linkedin.com/in/massna-ijaz-ba7278398/",
+          "https://orcid.org/0009-0000-2109-1894"
+        ]
+      }
+    ]
+  }
+  </script>
   
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,6 +90,11 @@
   <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
 </head>
 <body>
+<noscript>
+  <h1>Graph RAG Explorer</h1>
+  <p>Graph RAG Explorer turns PDF, DOCX and TXT files into a knowledge graph in Neo4j and answers questions by following the links between facts. A vector search pipeline with Qdrant and BM25 runs beside it, so you can compare graph RAG with vector RAG on the same question.</p>
+  <p>This app needs JavaScript. The code and setup guide are on <a href="https://github.com/massna-ijaz/graph-rag-explorer">GitHub</a>. Built by <a href="https://massna-ijaz-portfolio.vercel.app/">Massna Ijaz</a>.</p>
+</noscript>
 <div id="app">
 
   <!-- ── Header ──────────────────────────────────────────────────────────── -->
