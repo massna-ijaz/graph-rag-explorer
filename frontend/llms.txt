@@ -1,0 +1,19 @@
+# Graph RAG Explorer
+
+> Graph RAG Explorer is a Python web app that turns documents into a Neo4j knowledge graph and answers questions by following the links between facts. A vector RAG pipeline with Qdrant and BM25 runs beside it, so both can be compared on the same question.
+
+Built by Massna Ijaz, a machine learning engineer and computer vision researcher at the University of Gujrat, Pakistan.
+
+- Input: PDF, DOCX and TXT files, or pasted text
+- Graph search: up to 3 hops in Neo4j
+- Global search: Louvain communities with map-reduce over their reports
+- Vector search: Voyage AI embeddings, Qdrant, BM25 and FlashRank reranking
+- Router: sends a question to vector, local graph or global search, and picked the expected route for 3 of 6 test questions
+- Stack: Flask, LangChain, a language model on Groq, D3.js
+
+## Links
+
+- [Live app](https://graph-rag-explorer.vercel.app/): ask a question, upload a document or open the graph view
+- [Source code and setup guide](https://github.com/massna-ijaz/graph-rag-explorer)
+- [Retriever comparison](https://github.com/massna-ijaz/graph-rag-explorer/blob/main/ROUTES.md): vector, local and global search on the same questions, with the router's mistakes explained
+- [Author's portfolio](https://massna-ijaz-portfolio.vercel.app/)

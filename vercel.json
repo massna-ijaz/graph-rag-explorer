@@ -28,6 +28,10 @@
       "dest": "/frontend/index.html"
     },
     {
+      "src": "/(robots\\.txt|sitemap\\.xml|llms\\.txt|og\\.png)",
+      "dest": "/frontend/$1"
+    },
+    {
       "src": "/(.*)",
       "dest": "/api/index.py"
     }
